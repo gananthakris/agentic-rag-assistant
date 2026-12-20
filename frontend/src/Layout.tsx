@@ -17,7 +17,7 @@ export default function Layout() {
           <div className="flex items-center gap-2.5">
             <img src="/favicon.svg" alt="" className="h-8 w-8" />
             <div className="leading-tight">
-              <div className="text-sm font-semibold text-stone-900">Policy Assistant</div>
+              <div className="text-sm font-semibold text-stone-900">PolicyPilot</div>
               <div className="text-xs text-stone-500">Halvorsen Logistics</div>
             </div>
           </div>

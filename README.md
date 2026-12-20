@@ -1,4 +1,4 @@
-# Halvorsen Policy Assistant: agentic RAG with cited answers
+# PolicyPilot: agentic RAG that answers policy questions with sources
 
 An assistant that answers employees' questions from company policies. It searches with
 hybrid retrieval, grades its own results, rewrites the query when the match is weak, and
