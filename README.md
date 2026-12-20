@@ -14,15 +14,15 @@ policies are fictional.**
 
 ## Results
 
-Measured on 41 everyday questions with a known correct policy section, 3 the policies don't
+Measured on 42 everyday questions with a known correct policy section, 3 the policies don't
 answer and 3 that probe access control (`policy-assistant eval`, also shown in the app).
 
 | Retrieval | Right section first | In top 5 | MRR |
 |---|---|---|---|
-| Keyword (BM25) | 71% | 85% | 0.77 |
-| Vector | 76% | 98% | 0.84 |
-| Hybrid (BM25 + vector, RRF) | 81% | 95% | 0.86 |
-| **Hybrid + reranker** | **83%** | **98%** | **0.89** |
+| Keyword (BM25) | 69% | 86% | 0.76 |
+| Vector | 74% | 98% | 0.83 |
+| Hybrid (BM25 + vector, RRF) | 79% | 95% | 0.85 |
+| **Hybrid + reranker** | **81%** | **98%** | **0.88** |
 
 | Answers (offline engine) | |
 |---|---|
@@ -85,7 +85,7 @@ Docs: [Solution design](docs/solution-design.md) Â· [Runbook](docs/runbook.md) Â
 
 ```
 corpus/                 20 policy documents (markdown with owner, audience, updated date)
-evals/questions.json    41 answerable, 3 out-of-scope and 3 access-control questions
+evals/questions.json    42 answerable, 3 out-of-scope and 3 access-control questions
 src/policy_assistant/
   corpus.py             parsing, section chunks, roles
   index.py              BM25, Qdrant vectors, RRF fusion, cross-encoder rerank, access filter

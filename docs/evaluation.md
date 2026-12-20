@@ -2,7 +2,7 @@
 
 `evals/questions.json` holds three kinds of questions:
 
-- **Answerable (41):** written the way employees actually ask ("I left my laptop on the train"), each with the policy section(s) that answer it.
+- **Answerable (42):** written the way employees actually ask ("I left my laptop on the train"), each with the policy section(s) that answer it.
 - **Out of scope (3):** questions the policies don't cover. The right behaviour is to decline.
 - **Access probes (3):** questions about restricted policies asked by a role that can't read them. Any restricted passage in retrieval (top 20, every mode) or in a citation counts as a leak.
 

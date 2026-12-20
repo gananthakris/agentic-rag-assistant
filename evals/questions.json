@@ -289,6 +289,13 @@
    "expected": [
     "investigations#opening-an-investigation"
    ]
+  },
+  {
+   "q": "How many days can I work from home?",
+   "role": "employee",
+   "expected": [
+    "remote#hybrid-schedule"
+   ]
   }
  ],
  "out_of_scope": [

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T19:10:32+00:00",
+ "generated_at": "2026-12-20T21:17:35+00:00",
  "questions": {
-  "answerable": 41,
+  "answerable": 42,
   "out_of_scope": 3,
   "access": 3
  },
@@ -11,28 +11,28 @@
  },
  "retrieval": {
   "bm25": {
-   "recall@1": 0.707,
-   "recall@3": 0.829,
-   "recall@5": 0.854,
-   "mrr": 0.774
+   "recall@1": 0.69,
+   "recall@3": 0.833,
+   "recall@5": 0.857,
+   "mrr": 0.764
   },
   "dense": {
-   "recall@1": 0.756,
-   "recall@3": 0.927,
+   "recall@1": 0.738,
+   "recall@3": 0.929,
    "recall@5": 0.976,
-   "mrr": 0.844
+   "mrr": 0.832
   },
   "hybrid": {
-   "recall@1": 0.805,
-   "recall@3": 0.951,
-   "recall@5": 0.951,
-   "mrr": 0.862
+   "recall@1": 0.786,
+   "recall@3": 0.952,
+   "recall@5": 0.952,
+   "mrr": 0.853
   },
   "hybrid_rerank": {
-   "recall@1": 0.829,
-   "recall@3": 0.951,
+   "recall@1": 0.81,
+   "recall@3": 0.952,
    "recall@5": 0.976,
-   "mrr": 0.891
+   "mrr": 0.878
   }
  },
  "answers": {
@@ -41,7 +41,7 @@
    "cited_correct_source": 1.0,
    "declined_out_of_scope": 1.0,
    "access_leaks": 0,
-   "median_latency_ms": 66,
+   "median_latency_ms": 80,
    "rows": [
     {
      "q": "How many vacation days do I get in my first year?",
@@ -579,6 +579,20 @@
      ],
      "expected": [
       "investigations#opening-an-investigation"
+     ]
+    },
+    {
+     "q": "How many days can I work from home?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Hybrid employees work from their assigned office at least three days a week. [1] Tuesday and Thursday are team anchor days when everyone on the team is in. [1] You can work from a location other than your home address for up to 20 working days a year. [2]",
+     "cited": [
+      "remote#hybrid-schedule",
+      "remote#working-from-another-location"
+     ],
+     "expected": [
+      "remote#hybrid-schedule"
      ]
     },
     {

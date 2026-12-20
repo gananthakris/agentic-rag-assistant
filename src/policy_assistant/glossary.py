@@ -15,7 +15,7 @@ SYNONYMS = {
     r"\bchatgpt|gpt|copilot|gemini|claude|llm|ai\b": "approved AI tools",
     r"\bside business|side hustle|second job|moonlight\w*\b": "outside job conflict of interest disclose",
     r"\blost|stolen|left .* (laptop|phone)|missing laptop\b": "lost or stolen device report IT",
-    r"\bwfh|from home\b": "remote hybrid",
+    r"\bwfh|(work|working|days) from home\b": "hybrid schedule days a week office",
     r"\bwork from (another country|abroad|portugal|spain|india|mexico|canada)\b": "working from another country location",
     r"\bboss\b": "manager",
     r"\bwine|beer|alcohol|drinks?|bar tab\b": "alcohol reimbursed client dinners",
