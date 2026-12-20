@@ -1,0 +1,15 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: halvorsen-policy-assistant
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false            # leave blank to run offline (quoted answers, no API cost)
+      - key: LLM_DAILY_LIMIT  # caps Claude-answered questions per day
+        value: "100"
+      - key: QUESTIONS_PER_HOUR
+        value: "60"

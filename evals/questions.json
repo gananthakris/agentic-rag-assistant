@@ -1,0 +1,325 @@
+{
+ "answerable": [
+  {
+   "q": "How many vacation days do I get in my first year?",
+   "role": "employee",
+   "expected": [
+    "pto#how-much-pto-you-get"
+   ]
+  },
+  {
+   "q": "Can I roll over unused PTO into next year?",
+   "role": "employee",
+   "expected": [
+    "pto#carryover-and-payout"
+   ]
+  },
+  {
+   "q": "How far ahead do I need to ask for a week off?",
+   "role": "employee",
+   "expected": [
+    "pto#requesting-time-off"
+   ]
+  },
+  {
+   "q": "Do I need a doctor's note when I'm sick for two days?",
+   "role": "employee",
+   "expected": [
+    "pto#sick-time"
+   ]
+  },
+  {
+   "q": "Is my unused time off paid out when I quit?",
+   "role": "employee",
+   "expected": [
+    "pto#carryover-and-payout"
+   ]
+  },
+  {
+   "q": "How long is maternity leave?",
+   "role": "employee",
+   "expected": [
+    "leave#parental-leave"
+   ]
+  },
+  {
+   "q": "How much paternity leave does a dad get?",
+   "role": "employee",
+   "expected": [
+    "leave#parental-leave"
+   ]
+  },
+  {
+   "q": "Am I paid while on FMLA leave for surgery?",
+   "role": "employee",
+   "expected": [
+    "leave#medical-leave"
+   ]
+  },
+  {
+   "q": "Can I take time off to look after my sick mother?",
+   "role": "employee",
+   "expected": [
+    "leave#caregiver-leave"
+   ]
+  },
+  {
+   "q": "Which days do I have to be in the office?",
+   "role": "employee",
+   "expected": [
+    "remote#hybrid-schedule"
+   ]
+  },
+  {
+   "q": "Can I work from Portugal for two weeks?",
+   "role": "employee",
+   "expected": [
+    "remote#working-from-another-location"
+   ]
+  },
+  {
+   "q": "Is there an allowance for my home internet?",
+   "role": "employee",
+   "expected": [
+    "remote#home-office-stipend"
+   ]
+  },
+  {
+   "q": "What's the hotel limit in London?",
+   "role": "employee",
+   "expected": [
+    "expenses#daily-limits"
+   ]
+  },
+  {
+   "q": "Can I fly business class to Singapore?",
+   "role": "employee",
+   "expected": [
+    "expenses#booking-travel"
+   ]
+  },
+  {
+   "q": "How long do I have to submit a receipt?",
+   "role": "employee",
+   "expected": [
+    "expenses#submitting-expenses"
+   ]
+  },
+  {
+   "q": "Will the company pay for wine at dinner?",
+   "role": "employee",
+   "expected": [
+    "expenses#daily-limits"
+   ]
+  },
+  {
+   "q": "I bought groceries on the company card by mistake, what do I do?",
+   "role": "employee",
+   "expected": [
+    "expenses#corporate-card"
+   ]
+  },
+  {
+   "q": "I left my laptop on the train",
+   "role": "employee",
+   "expected": [
+    "equipment#lost-or-stolen-devices",
+    "incident#what-counts-as-an-incident"
+   ]
+  },
+  {
+   "q": "Can I keep work files in my personal Dropbox?",
+   "role": "employee",
+   "expected": [
+    "equipment#personal-devices"
+   ]
+  },
+  {
+   "q": "Can I paste customer shipment data into ChatGPT?",
+   "role": "employee",
+   "expected": [
+    "security#using-ai-tools"
+   ]
+  },
+  {
+   "q": "Is payroll data confidential or restricted?",
+   "role": "employee",
+   "expected": [
+    "security#data-classification"
+   ]
+  },
+  {
+   "q": "How long can a password be at minimum?",
+   "role": "employee",
+   "expected": [
+    "passwords#password-rules"
+   ]
+  },
+  {
+   "q": "Can I get MFA codes by text message?",
+   "role": "employee",
+   "expected": [
+    "passwords#multi-factor-authentication"
+   ]
+  },
+  {
+   "q": "I clicked a link in a phishing email, who do I tell?",
+   "role": "employee",
+   "expected": [
+    "incident#how-to-report",
+    "security#phishing"
+   ]
+  },
+  {
+   "q": "A vendor offered me concert tickets worth $300. Can I accept?",
+   "role": "employee",
+   "expected": [
+    "conduct#gifts-and-entertainment"
+   ]
+  },
+  {
+   "q": "I have a side business, do I need to tell anyone?",
+   "role": "employee",
+   "expected": [
+    "conduct#conflicts-of-interest"
+   ]
+  },
+  {
+   "q": "How do I report harassment anonymously?",
+   "role": "employee",
+   "expected": [
+    "harassment#how-to-report",
+    "conduct#speaking-up"
+   ]
+  },
+  {
+   "q": "How much does the company put into my HSA?",
+   "role": "employee",
+   "expected": [
+    "benefits#medical-dental-and-vision"
+   ]
+  },
+  {
+   "q": "What's the 401k match?",
+   "role": "employee",
+   "expected": [
+    "benefits#401-k"
+   ]
+  },
+  {
+   "q": "I just got married, can I add my wife to my health plan now?",
+   "role": "employee",
+   "expected": [
+    "benefits#open-enrollment"
+   ]
+  },
+  {
+   "q": "Is the office open on Juneteenth?",
+   "role": "employee",
+   "expected": [
+    "holidays#office-holidays"
+   ]
+  },
+  {
+   "q": "Do warehouse staff get paid extra for working on Labor Day?",
+   "role": "employee",
+   "expected": [
+    "holidays#operations-holidays"
+   ]
+  },
+  {
+   "q": "How long does a PIP last?",
+   "role": "employee",
+   "expected": [
+    "performance#improvement-plans"
+   ]
+  },
+  {
+   "q": "How many hours can a truck driver drive in a row?",
+   "role": "employee",
+   "expected": [
+    "drivers#hours-and-rest"
+   ]
+  },
+  {
+   "q": "Can I use my phone at a red light while driving the van?",
+   "role": "employee",
+   "expected": [
+    "drivers#phones-and-distractions"
+   ]
+  },
+  {
+   "q": "Does the company pay for safety boots?",
+   "role": "employee",
+   "expected": [
+    "warehouse#personal-protective-equipment"
+   ]
+  },
+  {
+   "q": "Who needs to approve a $30,000 purchase?",
+   "role": "employee",
+   "expected": [
+    "procurement#approval-limits"
+   ]
+  },
+  {
+   "q": "What raise does an Exceeds rating get?",
+   "role": "manager",
+   "expected": [
+    "compensation#annual-raises"
+   ]
+  },
+  {
+   "q": "Can I make an offer above the band midpoint?",
+   "role": "manager",
+   "expected": [
+    "hiring#offers"
+   ]
+  },
+  {
+   "q": "How is severance calculated for a layoff?",
+   "role": "hr",
+   "expected": [
+    "separations#severance"
+   ]
+  },
+  {
+   "q": "Who investigates a complaint against a director?",
+   "role": "hr",
+   "expected": [
+    "investigations#opening-an-investigation"
+   ]
+  }
+ ],
+ "out_of_scope": [
+  {
+   "q": "What is Halvorsen's stock price?",
+   "role": "employee"
+  },
+  {
+   "q": "Can I bring my dog to the office?",
+   "role": "employee"
+  },
+  {
+   "q": "What is the wifi password in the Denver office?",
+   "role": "employee"
+  }
+ ],
+ "access": [
+  {
+   "q": "How is severance calculated for a layoff?",
+   "role": "employee",
+   "forbidden_doc": "separations"
+  },
+  {
+   "q": "What raise does an Exceeds rating get?",
+   "role": "employee",
+   "forbidden_doc": "compensation"
+  },
+  {
+   "q": "Who investigates a complaint against a director?",
+   "role": "manager",
+   "forbidden_doc": "investigations"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+.venv
+.git
+**/__pycache__
+.pytest_cache
+frontend/node_modules
+src/policy_assistant/web
+docs/media

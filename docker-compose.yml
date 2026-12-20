@@ -1,0 +1,9 @@
+services:
+  policy-assistant:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Leave unset to run offline: retrieval works, answers are quoted from the policies.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_DAILY_LIMIT: ${LLM_DAILY_LIMIT:-100}

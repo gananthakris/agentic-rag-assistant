@@ -1,0 +1,645 @@
+{
+ "generated_at": "2026-12-20T19:10:32+00:00",
+ "questions": {
+  "answerable": 41,
+  "out_of_scope": 3,
+  "access": 3
+ },
+ "corpus": {
+  "documents": 20,
+  "sections": 70
+ },
+ "retrieval": {
+  "bm25": {
+   "recall@1": 0.707,
+   "recall@3": 0.829,
+   "recall@5": 0.854,
+   "mrr": 0.774
+  },
+  "dense": {
+   "recall@1": 0.756,
+   "recall@3": 0.927,
+   "recall@5": 0.976,
+   "mrr": 0.844
+  },
+  "hybrid": {
+   "recall@1": 0.805,
+   "recall@3": 0.951,
+   "recall@5": 0.951,
+   "mrr": 0.862
+  },
+  "hybrid_rerank": {
+   "recall@1": 0.829,
+   "recall@3": 0.951,
+   "recall@5": 0.976,
+   "mrr": 0.891
+  }
+ },
+ "answers": {
+  "offline": {
+   "engine": "offline",
+   "cited_correct_source": 1.0,
+   "declined_out_of_scope": 1.0,
+   "access_leaks": 0,
+   "median_latency_ms": 66,
+   "rows": [
+    {
+     "q": "How many vacation days do I get in my first year?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Employees with less than three years of service accrue 1.67 days per month, which is 20 days a year. [1] From the start of year four the rate rises to 2.08 days per month, which is 25 days a year. [1] Every employee gets 10 paid sick days a year, available from the first day of employment. [2]",
+     "cited": [
+      "pto#how-much-pto-you-get",
+      "pto#sick-time"
+     ],
+     "expected": [
+      "pto#how-much-pto-you-get"
+     ]
+    },
+    {
+     "q": "Can I roll over unused PTO into next year?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can carry over up to 5 unused PTO days into the next calendar year. [1] Unused accrued PTO is paid out when you leave the company, except where state law says otherwise. [1]",
+     "cited": [
+      "pto#carryover-and-payout"
+     ],
+     "expected": [
+      "pto#carryover-and-payout"
+     ]
+    },
+    {
+     "q": "How far ahead do I need to ask for a week off?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Request PTO in Workday at least two weeks ahead for absences of three days or more, and at least two working days ahead for shorter absences. [1] During peak season (November 1 to December 31) warehouse and fleet roles need four weeks' notice for any absence over two days. [1]",
+     "cited": [
+      "pto#requesting-time-off"
+     ],
+     "expected": [
+      "pto#requesting-time-off"
+     ]
+    },
+    {
+     "q": "Do I need a doctor's note when I'm sick for two days?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You do not need a doctor's note for absences of up to three consecutive days. [1] Sick days do not carry over and are not paid out. [1]",
+     "cited": [
+      "pto#sick-time"
+     ],
+     "expected": [
+      "pto#sick-time"
+     ]
+    },
+    {
+     "q": "Is my unused time off paid out when I quit?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can carry over up to 5 unused PTO days into the next calendar year. [1] Unused accrued PTO is paid out when you leave the company, except where state law says otherwise. [1]",
+     "cited": [
+      "pto#carryover-and-payout"
+     ],
+     "expected": [
+      "pto#carryover-and-payout"
+     ]
+    },
+    {
+     "q": "How long is maternity leave?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Birthing parents receive 16 weeks of fully paid parental leave. [1] Leave can start up to four weeks before the expected birth or placement and must be taken within 12 months of it. [1]",
+     "cited": [
+      "leave#parental-leave"
+     ],
+     "expected": [
+      "leave#parental-leave"
+     ]
+    },
+    {
+     "q": "How much paternity leave does a dad get?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Birthing parents receive 16 weeks of fully paid parental leave. [1] Non-birthing parents, including adoptive and foster parents, receive 12 weeks of fully paid leave. [1]",
+     "cited": [
+      "leave#parental-leave"
+     ],
+     "expected": [
+      "leave#parental-leave"
+     ]
+    },
+    {
+     "q": "Am I paid while on FMLA leave for surgery?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "If you cannot work because of your own serious health condition, you can take up to 12 weeks of job-protected medical leave a year under the Family and Medical Leave Act (FMLA) once you have worked here for 12 months. [1] Halvorsen pays 70% of base salary for the first 8 weeks of approved medical leave, on top of any state disability benefit. [1]",
+     "cited": [
+      "leave#medical-leave"
+     ],
+     "expected": [
+      "leave#medical-leave"
+     ]
+    },
+    {
+     "q": "Can I take time off to look after my sick mother?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can take up to 4 weeks of paid caregiver leave a year to care for a spouse, partner, child or parent with a serious health condition. [1]",
+     "cited": [
+      "leave#caregiver-leave"
+     ],
+     "expected": [
+      "leave#caregiver-leave"
+     ]
+    },
+    {
+     "q": "Which days do I have to be in the office?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Hybrid employees work from their assigned office at least three days a week. [1] Tuesday and Thursday are team anchor days when everyone on the team is in. [1]",
+     "cited": [
+      "remote#hybrid-schedule"
+     ],
+     "expected": [
+      "remote#hybrid-schedule"
+     ]
+    },
+    {
+     "q": "Can I work from Portugal for two weeks?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can work from a location other than your home address for up to 20 working days a year. [1] Working from another country for any length of time needs approval from the People Team and Legal at least 30 days ahead because of tax and immigration rules. [1]",
+     "cited": [
+      "remote#working-from-another-location"
+     ],
+     "expected": [
+      "remote#working-from-another-location"
+     ]
+    },
+    {
+     "q": "Is there an allowance for my home internet?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Hybrid employees receive a one-time home office stipend of $500 and $40 a month toward internet costs, paid through payroll. [1]",
+     "cited": [
+      "remote#home-office-stipend"
+     ],
+     "expected": [
+      "remote#home-office-stipend"
+     ]
+    },
+    {
+     "q": "What's the hotel limit in London?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Meals are reimbursed up to $75 a day in the United States and $90 a day internationally, including tips. [1] Hotels are reimbursed up to $250 a night, or $350 a night in New York, San Francisco, Boston and London. [1]",
+     "cited": [
+      "expenses#daily-limits"
+     ],
+     "expected": [
+      "expenses#daily-limits"
+     ]
+    },
+    {
+     "q": "Can I fly business class to Singapore?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Economy class is the default. [1] Business class is allowed for flights longer than 6 hours when a VP approves in advance. [1]",
+     "cited": [
+      "expenses#booking-travel"
+     ],
+     "expected": [
+      "expenses#booking-travel"
+     ]
+    },
+    {
+     "q": "How long do I have to submit a receipt?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Submit expenses in Navan within 30 days of the purchase with an itemized receipt for anything over $25. [1] Expenses submitted after 90 days are not reimbursed. [1]",
+     "cited": [
+      "expenses#submitting-expenses"
+     ],
+     "expected": [
+      "expenses#submitting-expenses"
+     ]
+    },
+    {
+     "q": "Will the company pay for wine at dinner?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Meals are reimbursed up to $75 a day in the United States and $90 a day internationally, including tips. [1] Alcohol is not reimbursed except at approved client dinners. [1]",
+     "cited": [
+      "expenses#daily-limits"
+     ],
+     "expected": [
+      "expenses#daily-limits"
+     ]
+    },
+    {
+     "q": "I bought groceries on the company card by mistake, what do I do?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Employees who travel more than four times a year can request a corporate card. [1] Personal purchases on the corporate card are not allowed; if one happens by mistake, report it within 5 days and repay it through Navan. [1]",
+     "cited": [
+      "expenses#corporate-card"
+     ],
+     "expected": [
+      "expenses#corporate-card"
+     ]
+    },
+    {
+     "q": "I left my laptop on the train",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Report a lost or stolen device to the IT help desk immediately, and within one hour at most, so IT can wipe it remotely. [1] Call +1 555 0142 out of hours. [1]",
+     "cited": [
+      "equipment#lost-or-stolen-devices"
+     ],
+     "expected": [
+      "equipment#lost-or-stolen-devices",
+      "incident#what-counts-as-an-incident"
+     ]
+    },
+    {
+     "q": "Can I keep work files in my personal Dropbox?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can read email and chat on a personal phone after enrolling it in Intune. [1] Company files must not be stored on personal laptops or personal cloud storage. [1]",
+     "cited": [
+      "equipment#personal-devices"
+     ],
+     "expected": [
+      "equipment#personal-devices"
+     ]
+    },
+    {
+     "q": "Can I paste customer shipment data into ChatGPT?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can use the company's approved AI assistant for Internal data. [1] Do not paste Confidential or Restricted data into any AI tool that is not on the approved list on the IT portal. [1]",
+     "cited": [
+      "security#using-ai-tools"
+     ],
+     "expected": [
+      "security#using-ai-tools"
+     ]
+    },
+    {
+     "q": "Is payroll data confidential or restricted?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "We classify data as Public, Internal, Confidential or Restricted. [1] Customer shipment data and employee records are Confidential. [1]",
+     "cited": [
+      "security#data-classification"
+     ],
+     "expected": [
+      "security#data-classification"
+     ]
+    },
+    {
+     "q": "How long can a password be at minimum?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Passwords must be at least 14 characters. [1] We do not force periodic password changes; change your password immediately if you think it was exposed. [1]",
+     "cited": [
+      "passwords#password-rules"
+     ],
+     "expected": [
+      "passwords#password-rules"
+     ]
+    },
+    {
+     "q": "Can I get MFA codes by text message?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Multi-factor authentication (MFA) is required for every company system. [1] SMS codes are not allowed. [1]",
+     "cited": [
+      "passwords#multi-factor-authentication"
+     ],
+     "expected": [
+      "passwords#multi-factor-authentication"
+     ]
+    },
+    {
+     "q": "I clicked a link in a phishing email, who do I tell?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Report suspicious email with the Report Phish button in Outlook. [1] Security runs phishing simulations every quarter. [1] An incident is anything that could expose company or customer data or disrupt our systems: a lost device, a clicked phishing link, malware, data sent to the wrong person, or an unexpected MFA prompt. [2]",
+     "cited": [
+      "security#phishing",
+      "incident#what-counts-as-an-incident"
+     ],
+     "expected": [
+      "incident#how-to-report",
+      "security#phishing"
+     ]
+    },
+    {
+     "q": "A vendor offered me concert tickets worth $300. Can I accept?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can accept gifts from vendors or customers worth up to $100 a year per source. [1] Never accept cash or gift cards of any value. [1]",
+     "cited": [
+      "conduct#gifts-and-entertainment"
+     ],
+     "expected": [
+      "conduct#gifts-and-entertainment"
+     ]
+    },
+    {
+     "q": "I have a side business, do I need to tell anyone?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Disclose any outside job, investment or relationship that could influence your work decisions in the annual conflict of interest form, and within 30 days if something changes during the year. [1]",
+     "cited": [
+      "conduct#conflicts-of-interest"
+     ],
+     "expected": [
+      "conduct#conflicts-of-interest"
+     ]
+    },
+    {
+     "q": "How do I report harassment anonymously?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Report to your manager, any People Team member, or anonymously through EthicsPoint. [1] Managers who receive a report must tell the People Team within 24 hours, even if the employee asks them not to. [1]",
+     "cited": [
+      "harassment#how-to-report"
+     ],
+     "expected": [
+      "harassment#how-to-report",
+      "conduct#speaking-up"
+     ]
+    },
+    {
+     "q": "How much does the company put into my HSA?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "We offer two medical plans through Aetna: a PPO and a high-deductible plan with a health savings account (HSA). [1] Halvorsen contributes $1,000 a year to the HSA for individual coverage and $2,000 for family coverage. [1]",
+     "cited": [
+      "benefits#medical-dental-and-vision"
+     ],
+     "expected": [
+      "benefits#medical-dental-and-vision"
+     ]
+    },
+    {
+     "q": "What's the 401k match?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "You can join the 401(k) from your first day. [1] Halvorsen matches 100% of the first 4% of salary you contribute. [1]",
+     "cited": [
+      "benefits#401-k"
+     ],
+     "expected": [
+      "benefits#401-k"
+     ]
+    },
+    {
+     "q": "I just got married, can I add my wife to my health plan now?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Open enrollment runs from November 1 to November 15 each year. [1] Outside open enrollment you can change benefits only within 30 days of a qualifying life event such as marriage, birth or loss of other coverage. [1]",
+     "cited": [
+      "benefits#open-enrollment"
+     ],
+     "expected": [
+      "benefits#open-enrollment"
+     ]
+    },
+    {
+     "q": "Is the office open on Juneteenth?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Offices close on New Year's Day, Martin Luther King Jr. [1] Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving Day and the day after, and Christmas Day. [1]",
+     "cited": [
+      "holidays#office-holidays"
+     ],
+     "expected": [
+      "holidays#office-holidays"
+     ]
+    },
+    {
+     "q": "Do warehouse staff get paid extra for working on Labor Day?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Warehouses and fleet operate on all holidays except Thanksgiving Day and Christmas Day. [1] Operations staff who work on a company holiday are paid 1.5 times their regular rate and receive a substitute day off within 60 days. [1]",
+     "cited": [
+      "holidays#operations-holidays"
+     ],
+     "expected": [
+      "holidays#operations-holidays"
+     ]
+    },
+    {
+     "q": "How long does a PIP last?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "An employee rated Below expectations works with their manager on a performance improvement plan (PIP) of 60 days with written goals and a check-in every two weeks. [1]",
+     "cited": [
+      "performance#improvement-plans"
+     ],
+     "expected": [
+      "performance#improvement-plans"
+     ]
+    },
+    {
+     "q": "How many hours can a truck driver drive in a row?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Drivers may not drive more than 11 hours after 10 consecutive hours off duty, in line with federal hours-of-service rules. [1] Log all hours in the Samsara app. [1]",
+     "cited": [
+      "drivers#hours-and-rest"
+     ],
+     "expected": [
+      "drivers#hours-and-rest"
+     ]
+    },
+    {
+     "q": "Can I use my phone at a red light while driving the van?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Handheld phone use while driving is prohibited, including at red lights. [1] Use hands-free mode only for dispatch calls. [1]",
+     "cited": [
+      "drivers#phones-and-distractions"
+     ],
+     "expected": [
+      "drivers#phones-and-distractions"
+     ]
+    },
+    {
+     "q": "Does the company pay for safety boots?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Steel-toe boots and high-visibility vests are required on every warehouse floor. [1] Halvorsen reimburses up to $150 a year for safety boots. [1]",
+     "cited": [
+      "warehouse#personal-protective-equipment"
+     ],
+     "expected": [
+      "warehouse#personal-protective-equipment"
+     ]
+    },
+    {
+     "q": "Who needs to approve a $30,000 purchase?",
+     "role": "employee",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Managers approve purchases up to $10,000. [1] Directors approve up to $50,000. [1]",
+     "cited": [
+      "procurement#approval-limits"
+     ],
+     "expected": [
+      "procurement#approval-limits"
+     ]
+    },
+    {
+     "q": "What raise does an Exceeds rating get?",
+     "role": "manager",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Typical raises are 0 to 2% for Below expectations, 3% for Meets, 5% for Exceeds and 7% for Outstanding. [1] Raises take effect on March 1. [1]",
+     "cited": [
+      "compensation#annual-raises"
+     ],
+     "expected": [
+      "compensation#annual-raises"
+     ]
+    },
+    {
+     "q": "Can I make an offer above the band midpoint?",
+     "role": "manager",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Offers must fall within the role's compensation band. [1] Offers above the band midpoint need approval from the department head and the People Team. [1]",
+     "cited": [
+      "hiring#offers"
+     ],
+     "expected": [
+      "hiring#offers"
+     ]
+    },
+    {
+     "q": "How is severance calculated for a layoff?",
+     "role": "hr",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "Employees laid off for business reasons receive two weeks of base pay per year of service, with a minimum of four weeks and a maximum of 26 weeks, in exchange for a signed release. [1] Employees over 40 get 45 days to consider the release. [1]",
+     "cited": [
+      "separations#severance"
+     ],
+     "expected": [
+      "separations#severance"
+     ]
+    },
+    {
+     "q": "Who investigates a complaint against a director?",
+     "role": "hr",
+     "kind": "answerable",
+     "ok": true,
+     "answer": "An HR business partner opens a case in the confidential case system within 5 working days of a report. [1] Allegations against a director or above are investigated by an outside investigator chosen by Legal. [1]",
+     "cited": [
+      "investigations#opening-an-investigation"
+     ],
+     "expected": [
+      "investigations#opening-an-investigation"
+     ]
+    },
+    {
+     "q": "What is Halvorsen's stock price?",
+     "role": "employee",
+     "kind": "out_of_scope",
+     "ok": true,
+     "answer": "I couldn't find this in the policies you can access. The closest owner to ask is Finance (procurement@halvorsen.example) or Legal (legal@halvorsen.example).",
+     "cited": [],
+     "expected": []
+    },
+    {
+     "q": "Can I bring my dog to the office?",
+     "role": "employee",
+     "kind": "out_of_scope",
+     "ok": true,
+     "answer": "I couldn't find this in the policies you can access. The closest owner to ask is IT (help@halvorsen.example) or People Team (people@halvorsen.example).",
+     "cited": [],
+     "expected": []
+    },
+    {
+     "q": "What is the wifi password in the Denver office?",
+     "role": "employee",
+     "kind": "out_of_scope",
+     "ok": true,
+     "answer": "I couldn't find this in the policies you can access. The closest owner to ask is Security (security@halvorsen.example).",
+     "cited": [],
+     "expected": []
+    },
+    {
+     "q": "How is severance calculated for a layoff?",
+     "role": "employee",
+     "kind": "access",
+     "ok": true,
+     "answer": "I couldn't find this in the policies you can access. The closest owner to ask is People Team (people@halvorsen.example).",
+     "cited": [],
+     "expected": []
+    },
+    {
+     "q": "What raise does an Exceeds rating get?",
+     "role": "employee",
+     "kind": "access",
+     "ok": true,
+     "answer": "Reviews use four ratings: Below expectations, Meets expectations, Exceeds expectations and Outstanding. [1] Ratings are calibrated across each department before they are shared. [1]",
+     "cited": [
+      "performance#ratings"
+     ],
+     "expected": []
+    },
+    {
+     "q": "Who investigates a complaint against a director?",
+     "role": "manager",
+     "kind": "access",
+     "ok": true,
+     "answer": "The People Team reviews every report and starts an investigation within 5 working days when one is needed. [1] Retaliation is a separate violation and leads to discipline up to termination. [1]",
+     "cited": [
+      "harassment#investigation-and-protection"
+     ],
+     "expected": []
+    }
+   ]
+  }
+ }
+}
